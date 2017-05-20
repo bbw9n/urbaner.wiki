@@ -5,5 +5,7 @@ Builtin `net/http` as web framework.
 [`gorm`](https://github.com/jinzhu/gorm)
 
 ## Serialization
-[`protobuf`](https://github.com/google/protobuf), 
-Compiler: [`gogo-protobuf`](https://github.com/gogo/protobuf)
+- [`protobuf`](https://github.com/google/protobuf), 
+- Compiler: [`gogo-protobuf`](https://github.com/gogo/protobuf)
+
+
